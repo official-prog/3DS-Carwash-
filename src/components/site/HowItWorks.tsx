@@ -2,10 +2,10 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 
 const steps = [
-  { n: "01", title: "Drive In", desc: "Pull up to our automated entry. Guide lights position your vehicle perfectly on the conveyor — no need to steer.", },
+  { n: "01", title: "Drive In", desc: "Pull up to our automated entry. Guide lights position your vehicle perfectly on the conveyor - no need to steer.", },
   { n: "02", title: "Automated Wash", desc: "Soft-touch foam applicators and triple-color suds envelop your car in a cinematic wash sequence.", },
   { n: "03", title: "Deep Clean & Rinse", desc: "High-pressure jets target wheels, undercarriage and tight panels. Every surface, every angle.", },
-  { n: "04", title: "Spot-Free Dry", desc: "De-ionized water rinse followed by 200°F air blades — zero streaks, zero water spots.", },
+  { n: "04", title: "Spot-Free Dry", desc: "De-ionized water rinse followed by 200°F air blades - zero streaks, zero water spots.", },
   { n: "05", title: "Exit Shining", desc: "Drive out into our covered finish bay. Vacuum stations are free with every wash.", },
 ];
 

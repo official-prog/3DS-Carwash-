@@ -16,15 +16,15 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Cloud Car Wash — Premium Winnipeg Car Wash on St Mary's Rd" },
+      { title: "Cloud Car Wash - Premium Winnipeg Car Wash on St Mary's Rd" },
       { name: "description", content: "Premium automated car wash in Winnipeg, Manitoba. Express, Deluxe & Premium washes, spot-free rinse, and unlimited monthly memberships. Located at 1677 St Mary's Rd." },
       { name: "keywords", content: "Winnipeg Car Wash, Premium Car Wash Winnipeg, Automated Car Wash Manitoba, Express Car Wash, Spot-Free Car Wash, Unlimited Car Wash Plans, Luxury Car Wash Winnipeg, Fast Car Wash Near Me, St Mary's Rd Car Wash" },
-      { property: "og:title", content: "Cloud Car Wash — Premium Winnipeg Car Wash" },
+      { property: "og:title", content: "Cloud Car Wash - Premium Winnipeg Car Wash" },
       { property: "og:description", content: "Fast, modern, premium vehicle cleaning designed for Winnipeg drivers who care about every detail." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Cloud Car Wash — Premium Winnipeg Car Wash" },
+      { name: "twitter:title", content: "Cloud Car Wash - Premium Winnipeg Car Wash" },
       { name: "twitter:description", content: "Experience the future of car wash. 1677 St Mary's Rd, Winnipeg." },
     ],
     links: [{ rel: "canonical", href: "/" }],

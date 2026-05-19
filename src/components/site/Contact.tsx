@@ -69,7 +69,7 @@ export function Contact() {
             Questions? <span className="text-gradient">Talk to us.</span>
           </h2>
           <p className="mt-6 text-muted-foreground">
-            Tell us about your vehicle and what you're after — we'll get back to you fast.
+            Tell us about your vehicle and what you're after - we'll get back to you fast.
           </p>
         </motion.div>
 
