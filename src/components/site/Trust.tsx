@@ -39,7 +39,7 @@ export function Trust() {
             Clear billing. <span className="text-gradient">No surprises.</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            We believe in showing you exactly how our payment process works — so
+            We believe in showing you exactly how our payment process works - so
             you always know what's happening with your card.
           </p>
         </motion.div>

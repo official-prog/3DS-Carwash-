@@ -29,7 +29,7 @@ export function Gallery() {
             </h2>
           </div>
           <p className="text-muted-foreground max-w-md">
-            Every wash is a small piece of choreography — water, light, foam,
+            Every wash is a small piece of choreography - water, light, foam,
             and finish working in perfect harmony.
           </p>
         </motion.div>

@@ -43,7 +43,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li>1677 St Mary's Rd</li>
               <li>Winnipeg, MB, Canada</li>
-              <li className="pt-2 text-foreground">Mon — Sun · 7am – 9pm</li>
+              <li className="pt-2 text-foreground">Mon - Sun · 7am – 9pm</li>
             </ul>
             <div className="flex gap-2 mt-5">
               {["IG", "FB", "GG"].map((s) => (

@@ -30,7 +30,7 @@ export function Services() {
             Engineered for every <span className="text-gradient">vehicle</span>, every season.
           </h2>
           <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
-            From a 3-minute express to a full ceramic-sealed premium detail —
+            From a 3-minute express to a full ceramic-sealed premium detail -
             choose the experience that matches your standards.
           </p>
         </motion.div>

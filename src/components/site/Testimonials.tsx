@@ -21,10 +21,10 @@ function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
 }
 
 const testimonials = [
-  { name: "Marcus L.", role: "Winnipeg, MB", text: "Best wash in the city. The premium ceramic seal lasted through two months of slush — incredible." },
+  { name: "Marcus L.", role: "Winnipeg, MB", text: "Best wash in the city. The premium ceramic seal lasted through two months of slush - incredible." },
   { name: "Priya S.", role: "St. Vital", text: "Membership pays for itself in two weeks. I'm in and out in under five minutes every time." },
   { name: "James W.", role: "Fort Garry", text: "Finally a car wash that treats my truck like the investment it is. Spot-free finish every single time." },
-  { name: "Élise R.", role: "Crescentwood", text: "Love the transparency on billing. The pending charge thing used to freak me out — now I get it." },
+  { name: "Élise R.", role: "Crescentwood", text: "Love the transparency on billing. The pending charge thing used to freak me out - now I get it." },
 ];
 
 export function Testimonials() {

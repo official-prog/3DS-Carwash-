@@ -76,9 +76,9 @@ export function Location() {
                 <h3 className="font-display font-semibold">Hours</h3>
               </div>
               <div className="text-sm text-muted-foreground space-y-1.5">
-                <div className="flex justify-between"><span>Mon — Fri</span><span className="text-foreground">7:00 — 21:00</span></div>
-                <div className="flex justify-between"><span>Saturday</span><span className="text-foreground">8:00 — 21:00</span></div>
-                <div className="flex justify-between"><span>Sunday</span><span className="text-foreground">9:00 — 19:00</span></div>
+                <div className="flex justify-between"><span>Mon - Fri</span><span className="text-foreground">7:00 - 21:00</span></div>
+                <div className="flex justify-between"><span>Saturday</span><span className="text-foreground">8:00 - 21:00</span></div>
+                <div className="flex justify-between"><span>Sunday</span><span className="text-foreground">9:00 - 19:00</span></div>
               </div>
             </div>
 
