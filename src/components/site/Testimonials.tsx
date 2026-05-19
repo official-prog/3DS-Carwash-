@@ -64,7 +64,7 @@ export function Testimonials() {
         >
           <div className="text-xs uppercase tracking-[0.3em] text-electric mb-4">Customer Experience</div>
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight">
-            Winnipeg trusts <span className="text-gradient">Cloud</span>.
+            Winnipeg trusts <span className="text-gradient">Henry's</span>.
           </h2>
         </motion.div>
 

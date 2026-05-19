@@ -33,10 +33,10 @@ export function Nav() {
           <a href="#top" className="flex items-center gap-2.5 group">
             <div className="relative h-8 w-8 rounded-full bg-gradient-to-br from-electric to-cyan-neon neon-glow">
               <div className="absolute inset-1 rounded-full bg-background/80 backdrop-blur" />
-              <div className="absolute inset-0 flex items-center justify-center text-xs font-bold text-electric">C</div>
+              <div className="absolute inset-0 flex items-center justify-center text-xs font-bold text-electric">H</div>
             </div>
             <div className="leading-tight">
-              <div className="font-display text-sm font-semibold tracking-tight">Cloud Car Wash</div>
+              <div className="font-display text-sm font-semibold tracking-tight">Henry's Car Wash</div>
               <div className="text-[10px] text-muted-foreground tracking-widest uppercase">Winnipeg · MB</div>
             </div>
           </a>

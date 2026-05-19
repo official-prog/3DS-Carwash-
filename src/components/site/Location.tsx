@@ -14,7 +14,7 @@ export function Location() {
         >
           <div className="text-xs uppercase tracking-[0.3em] text-electric mb-4">Visit Us</div>
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight">
-            Find us on <span className="text-gradient">St Mary's Rd</span>.
+            Find us on <span className="text-gradient">Pandora Ave W</span>.
           </h2>
         </motion.div>
 
@@ -28,8 +28,8 @@ export function Location() {
             className="lg:col-span-3 relative rounded-3xl overflow-hidden glass-strong p-2 aspect-[4/3] lg:aspect-auto lg:min-h-[500px]"
           >
             <iframe
-              title="Cloud Car Wash on Google Maps"
-              src="https://www.google.com/maps?q=1677+St+Mary%27s+Rd,+Winnipeg,+MB&output=embed"
+              title="Henry's Car Wash on Google Maps"
+              src="https://www.google.com/maps?q=107+Pandora+Ave+W,+Winnipeg,+MB+R2C+1M4&output=embed"
               className="absolute inset-2 w-[calc(100%-1rem)] h-[calc(100%-1rem)] rounded-2xl grayscale-[40%] contrast-110"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -41,7 +41,7 @@ export function Location() {
               </div>
               <div>
                 <div className="text-[10px] uppercase tracking-widest text-muted-foreground">You'll find us here</div>
-                <div className="font-display font-semibold text-sm">1677 St Mary's Rd</div>
+                <div className="font-display font-semibold text-sm">107 Pandora Ave W</div>
               </div>
             </div>
           </motion.div>
@@ -62,8 +62,8 @@ export function Location() {
                 <h3 className="font-display font-semibold">Address</h3>
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                1677 St Mary's Rd<br />
-                Winnipeg, Manitoba<br />
+                107 Pandora Ave W<br />
+                Winnipeg, Manitoba R2C 1M4<br />
                 Canada
               </p>
             </div>
@@ -92,10 +92,13 @@ export function Location() {
               <p className="text-sm text-muted-foreground">
                 Walk-in friendly, no booking required.
               </p>
+              <a href="tel:2042224086" className="mt-2 inline-block text-sm font-medium text-electric hover:underline">
+                204-222-4086
+              </a>
             </div>
 
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=1677+St+Mary%27s+Rd,+Winnipeg,+MB"
+              href="https://www.google.com/maps/dir/?api=1&destination=107+Pandora+Ave+W,+Winnipeg,+MB"
               target="_blank" rel="noopener"
               className="group inline-flex items-center justify-center gap-2 rounded-3xl bg-gradient-to-r from-electric to-cyan-neon text-background font-medium py-5 hover:scale-[1.01] transition-transform duration-500 ease-cinema neon-glow"
             >
