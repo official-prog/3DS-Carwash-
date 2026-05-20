@@ -5,10 +5,10 @@ import g3 from "@/assets/gallery-3.jpg";
 import g4 from "@/assets/gallery-4.jpg";
 
 const images = [
-  { src: g2, alt: "Luxury silver sports car emerging from a neon-lit car wash", h: "tall", w: 1280, hgt: 1024 },
-  { src: g1, alt: "Macro shot of water droplets on glossy black paint", h: "tall", w: 1024, hgt: 1280 },
-  { src: g4, alt: "Spinning car wash brushes with cinematic motion blur", h: "short", w: 1280, hgt: 1024 },
-  { src: g3, alt: "Soap foam covering a dark luxury vehicle with neon rim lighting", h: "tall", w: 1024, hgt: 1024 },
+  { src: g2, alt: "White car with water droplets after a spot-free rinse", h: "tall", w: 1280, hgt: 1024 },
+  { src: g1, alt: "Water splash on a black car during a professional car wash", h: "tall", w: 1280, hgt: 1024 },
+  { src: g4, alt: "Hand washing a red car hood with a sponge at an outdoor wash station", h: "short", w: 1280, hgt: 1024 },
+  { src: g3, alt: "Porsche wheel being cleaned with high-pressure water", h: "tall", w: 1280, hgt: 1024 },
 ];
 
 export function Gallery() {

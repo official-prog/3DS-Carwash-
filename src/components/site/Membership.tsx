@@ -43,7 +43,7 @@ export function Membership() {
             Wash as often as you <span className="text-gradient">want.</span>
           </h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            One flat monthly price. Drive in. Drive out shining. Repeat as many times as Brandon's winters demand.
+            One flat monthly price. Drive in. Drive out shining. Repeat as many times as Neepawa's winters demand.
           </p>
         </motion.div>
 

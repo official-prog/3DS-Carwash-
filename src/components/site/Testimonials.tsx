@@ -21,10 +21,10 @@ function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
 }
 
 const testimonials = [
-  { name: "Marcus L.", role: "Brandon, MB", text: "Best wash in the city. The ultimate ceramic seal lasted through two months of Manitoba slush - incredible." },
-  { name: "Priya S.", role: "Brandon East", text: "Membership pays for itself in two weeks. I'm in and out in under five minutes every time." },
-  { name: "James W.", role: "Brandon West", text: "Finally a car wash that treats my truck like the investment it is. Salt Shield is a game changer for winters here." },
-  { name: "Élise R.", role: "Rosser Ave", text: "Great staff and always spotless results. The Salt Shield add-on is worth every penny come January." },
+  { name: "Tyler M.", role: "Neepawa, MB", text: "Best car wash in town. The premium ceramic finish lasted through two months of Manitoba road salt — incredible." },
+  { name: "Sandra K.", role: "Neepawa, MB", text: "Membership pays for itself in two weeks. I'm in and out in under five minutes every single time." },
+  { name: "Dale W.", role: "Neepawa, MB", text: "3D'S always does a flawless job. The undercarriage wash is a must every winter — my truck thanks me." },
+  { name: "Michelle R.", role: "Neepawa, MB", text: "Friendly staff, great results, and super convenient location on Main Street. Can't recommend enough!" },
 ];
 
 export function Testimonials() {
@@ -64,7 +64,7 @@ export function Testimonials() {
         >
           <div className="text-xs uppercase tracking-[0.3em] text-electric mb-4">Customer Experience</div>
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight">
-            Brandon trusts <span className="text-gradient">Giant</span>.
+            Neepawa trusts <span className="text-gradient">3D'S</span>.
           </h2>
         </motion.div>
 
