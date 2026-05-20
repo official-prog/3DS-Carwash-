@@ -55,7 +55,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 self-start rounded-full glass px-4 py-1.5 text-xs tracking-widest uppercase text-muted-foreground mb-8"
         >
           <span className="h-1.5 w-1.5 rounded-full bg-electric animate-pulse-glow" />
-          107 Pandora Ave W · Winnipeg
+          102 William Street · Radisson
         </motion.div>
 
         <motion.h1
@@ -64,8 +64,8 @@ export function Hero() {
           transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1], delay: 0.4 }}
           className="font-display text-5xl sm:text-7xl lg:text-8xl font-semibold leading-[0.95] tracking-tight max-w-5xl"
         >
-          Henry's Car Wash{" "}
-          <span className="text-gradient neon-text">Winnipeg</span>
+          Pierson{" "}
+          <span className="text-gradient neon-text">Carwash</span>
         </motion.h1>
 
         <motion.p
@@ -74,8 +74,8 @@ export function Hero() {
           transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1], delay: 0.7 }}
           className="mt-8 max-w-xl text-lg text-muted-foreground leading-relaxed"
         >
-          Fast, reliable, and thorough vehicle cleaning at 107 Pandora Ave W —
-          serving Winnipeg drivers since day one.
+          Fast, reliable, and thorough vehicle cleaning at 102 William Street —
+          serving Radisson drivers since day one.
         </motion.p>
 
         <motion.div
@@ -90,7 +90,7 @@ export function Hero() {
             <svg className="relative z-10 h-4 w-4 transition-transform duration-500 ease-cinema group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             <span className="absolute inset-0 bg-gradient-to-r from-electric to-cyan-neon opacity-0 group-hover:opacity-100 transition-opacity duration-700 ease-cinema" />
           </a>
-          <a href="https://www.google.com/maps/dir/?api=1&destination=107+Pandora+Ave+W,+Winnipeg,+MB" target="_blank" rel="noopener"
+          <a href="https://www.google.com/maps/dir/?api=1&destination=102+William+Street,+Radisson,+SK" target="_blank" rel="noopener"
             className="group inline-flex items-center gap-3 rounded-full glass-strong px-7 py-4 text-sm font-medium hover:border-electric/40 transition-all duration-500 ease-cinema">
             <svg className="h-4 w-4 text-electric" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
             Get Directions
