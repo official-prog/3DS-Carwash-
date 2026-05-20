@@ -14,7 +14,7 @@ export function Location() {
         >
           <div className="text-xs uppercase tracking-[0.3em] text-electric mb-4">Visit Us</div>
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight">
-            Find us on <span className="text-gradient">William Street</span>.
+            Find us on <span className="text-gradient">Parker Blvd</span>.
           </h2>
         </motion.div>
 
@@ -28,8 +28,8 @@ export function Location() {
             className="lg:col-span-3 relative rounded-3xl overflow-hidden glass-strong p-2 aspect-[4/3] lg:aspect-auto lg:min-h-[500px]"
           >
             <iframe
-              title="Pierson Carwash on Google Maps"
-              src="https://www.google.com/maps?q=102+William+Street,+Radisson,+SK+S0K+3L0&output=embed"
+              title="Giant Car &amp; Truck Wash on Google Maps"
+              src="https://www.google.com/maps?q=1515+Parker+Blvd,+Brandon,+MB+R7A+7P7&output=embed"
               className="absolute inset-2 w-[calc(100%-1rem)] h-[calc(100%-1rem)] rounded-2xl grayscale-[40%] contrast-110"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -41,7 +41,7 @@ export function Location() {
               </div>
               <div>
                 <div className="text-[10px] uppercase tracking-widest text-muted-foreground">You'll find us here</div>
-                <div className="font-display font-semibold text-sm">102 William Street</div>
+                <div className="font-display font-semibold text-sm">1515 Parker Blvd</div>
               </div>
             </div>
           </motion.div>
@@ -62,8 +62,8 @@ export function Location() {
                 <h3 className="font-display font-semibold">Address</h3>
               </div>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                102 William Street<br />
-                Radisson, Saskatchewan S0K 3L0<br />
+                1515 Parker Blvd<br />
+                Brandon, Manitoba R7A 7P7<br />
                 Canada
               </p>
             </div>
@@ -90,15 +90,19 @@ export function Location() {
                 <h3 className="font-display font-semibold">Contact</h3>
               </div>
               <p className="text-sm text-muted-foreground">
-                Walk-in friendly, no booking required.
+                Walk-in friendly, no booking required. Detailing by appointment.
               </p>
-              <a href="tel:3063615840" className="mt-2 inline-block text-sm font-medium text-electric hover:underline">
-                306-361-5840
+              <a href="tel:2047275228" className="mt-2 inline-block text-sm font-medium text-electric hover:underline">
+                204-727-5228
+              </a>
+              <br />
+              <a href="mailto:dionpeech@gmail.com" className="mt-1 inline-block text-sm font-medium text-electric hover:underline">
+                dionpeech@gmail.com
               </a>
             </div>
 
             <a
-              href="https://www.google.com/maps/dir/?api=1&destination=102+William+Street,+Radisson,+SK"
+              href="https://www.google.com/maps/dir/?api=1&destination=1515+Parker+Blvd,+Brandon,+MB"
               target="_blank" rel="noopener"
               className="group inline-flex items-center justify-center gap-2 rounded-3xl bg-gradient-to-r from-electric to-cyan-neon text-background font-medium py-5 hover:scale-[1.01] transition-transform duration-500 ease-cinema neon-glow"
             >

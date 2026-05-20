@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 import { Droplets, Sparkles, Crown, Wrench, Wind, Car, Infinity as InfinityIcon } from "lucide-react";
 
 const services = [
-  { icon: Droplets, name: "Express Wash", price: "$12", time: "3 min", features: ["Pre-soak", "Foam bath", "High-pressure rinse", "Air dry"], accent: false },
-  { icon: Sparkles, name: "Deluxe Wash", price: "$18", time: "5 min", features: ["Everything in Express", "Triple-foam polish", "Wheel cleaner", "Rain repellent"], accent: false },
-  { icon: Crown, name: "Premium Wash", price: "$25", time: "7 min", features: ["Everything in Deluxe", "Ceramic seal coat", "Tire shine", "Spot-free rinse", "Hot wax"], accent: true },
-  { icon: Wrench, name: "Undercarriage", price: "+$5", time: "Add-on", features: ["Salt & grime removal", "Anti-rust treatment", "Underbody flush"], accent: false },
-  { icon: Wind, name: "Spot-Free Rinse", price: "Included", time: "Final stage", features: ["De-ionized water", "Mineral-free finish", "Zero streaks"], accent: false },
-  { icon: Car, name: "Vacuum Stations", price: "Free", time: "Self-serve", features: ["Powerful suction", "Free with wash", "24 stations available"], accent: false },
+  { icon: Droplets, name: "Basic Wash", price: "$14", time: "3 min", features: ["Pre-soak", "Foam bath", "High-pressure rinse", "Air dry"], accent: false },
+  { icon: Sparkles, name: "Deluxe Wash", price: "$20", time: "5 min", features: ["Everything in Basic", "Triple-foam polish", "Wheel cleaner", "Rain repellent"], accent: false },
+  { icon: Crown, name: "Ultimate Wash", price: "$28", time: "7 min", features: ["Everything in Deluxe", "Ceramic seal coat", "Tire shine", "Spot-free rinse", "Hot wax"], accent: true },
+  { icon: Car, name: "Truck Wash", price: "$22", time: "5 min", features: ["Full-size truck & SUV", "Undercarriage flush", "High-reach foam wash", "Mud & grime removal"], accent: false },
+  { icon: Wrench, name: "Salt Shield", price: "+$6", time: "Add-on", features: ["Winter salt removal", "Anti-rust undercoat", "Full underbody flush", "Corrosion protection"], accent: false },
+  { icon: Wind, name: "Auto Detailing", price: "Call us", time: "By appt", features: ["Interior deep clean", "Paint polish & wax", "Leather conditioning", "Engine bay clean"], accent: false },
   { icon: InfinityIcon, name: "Membership Plans", price: "From $29/mo", time: "Unlimited", features: ["Unlimited washes", "Priority lane", "Member discounts"], accent: true },
 ];
 
@@ -27,11 +27,11 @@ export function Services() {
         >
           <div className="text-xs uppercase tracking-[0.3em] text-electric mb-4">Wash Packages</div>
           <h2 className="font-display text-4xl sm:text-6xl font-semibold leading-[1.05] tracking-tight">
-            Engineered for every <span className="text-gradient">vehicle</span>, every season.
+            Built for cars, trucks, and everything <span className="text-gradient">in between</span>.
           </h2>
           <p className="mt-6 text-lg text-muted-foreground max-w-2xl">
-            From a 3-minute express to a full ceramic-sealed premium detail -
-            choose the experience that matches your standards.
+            From a quick basic wash to a full ultimate detail with Salt Shield protection —
+            choose the experience that matches your vehicle and Manitoba's toughest seasons.
           </p>
         </motion.div>
 
